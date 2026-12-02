@@ -1,0 +1,1 @@
+Para o agente em campo, a conferência começa pela leitura do QR Code. Com conexão, a consulta é feita online. Sem sinal, o pacote previamente baixado permite verificar a assinatura digital e consultar as informações disponíveis no aparelho. Quando a conexão volta, as consultas pendentes podem ser sincronizadas.
