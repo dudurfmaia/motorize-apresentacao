@@ -1,0 +1,52 @@
+{
+  "durationSeconds": 165,
+  "illustrationsNotRealFootage": true,
+  "voiceTempo": 1,
+  "integratedLoudnessLUFS": -18.9,
+  "truePeakDbfs": -3.4,
+  "assets": [
+    {
+      "file": "remotion/public/v2/01-preparacao.png",
+      "kind": "AI-generated original still image; animated with deterministic camera motion",
+      "realFootage": false,
+      "sha256": "6447b00b2b28dc38c69189f5a83728c555733f2755b7902abb7aad6fdf7608c0"
+    },
+    {
+      "file": "remotion/public/v2/02-cidade.png",
+      "kind": "AI-generated original still image; animated with deterministic camera motion",
+      "realFootage": false,
+      "sha256": "0110fa009165ef33fe90395bc236fa9841b40c5c3cb4e813778670e005b64dcf"
+    },
+    {
+      "file": "remotion/public/v2/03-entrega.png",
+      "kind": "AI-generated original still image; animated with deterministic camera motion",
+      "realFootage": false,
+      "sha256": "cfe5f5b022496b9a0bfb5e8cdc165491dca80b3dcfde0a160c1cfe6369486ede"
+    },
+    {
+      "file": "remotion/public/v2/audio/mix-com-locucao.wav",
+      "kind": "Final mix with narration supplied by user",
+      "sha256": "1ad3a06c6365ee3b416b8bb4ed7c7859271f113b25001c6dc97866e7fbb36818"
+    },
+    {
+      "file": "remotion/public/v2/audio/mix-sem-locucao.wav",
+      "kind": "Music and sound effects without narration",
+      "sha256": "dec1437b918ca543642340dfe906bd73ecc55750c2fb02f34fbdbabbd729b821"
+    },
+    {
+      "file": "remotion/public/v2/audio/voz-normalizada.wav",
+      "kind": "User narration with added pauses and loudness processing; unchanged pitch and tempo",
+      "sha256": "dc77e7569106636b0e90defc6f81e90846b21632a698590bd64da3e44169e7de"
+    },
+    {
+      "file": "remotion/public/v2/audio/soundtrack.wav",
+      "kind": "Original deterministic music synthesis",
+      "sha256": "b110bdd79b17e87ca37b8f737a0c518bd39cedfaace4b79ffb06cf62e41c3476"
+    },
+    {
+      "file": "remotion/public/v2/audio/sfx.wav",
+      "kind": "Original deterministic sound design synthesis",
+      "sha256": "4037b32b84f449b2b3557cc038243462ae3c604c0efbb5091cfc35fd630c4067"
+    }
+  ]
+}
