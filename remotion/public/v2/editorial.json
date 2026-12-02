@@ -1,0 +1,82 @@
+[
+  {
+    "id": "01-cidade",
+    "startSeconds": 0,
+    "endSeconds": 15,
+    "title": "A cidade em movimento",
+    "text": "Antes de a cidade despertar, alguém já está a caminho. Entre o comércio e a casa de cada pessoa, existe quem faz a cidade acontecer. Gente que trabalha, entrega e conecta.",
+    "visual": "Planos reais de motociclista com capacete, preparação da moto, entregas e comércio. Material de banco identificado como ilustrativo; sem atribuir a localização a Toritama.",
+    "targetSeconds": 15,
+    "wordCount": 31
+  },
+  {
+    "id": "02-problema",
+    "startSeconds": 15,
+    "endSeconds": 35,
+    "title": "A problemática",
+    "text": "Mas, quando informações e documentos ficam espalhados, um processo simples pode virar retrabalho. Quem entrega precisa saber o que enviar e acompanhar o próprio cadastro. Quem analisa precisa encontrar os documentos certos. E quem fiscaliza precisa conferir uma credencial com confiança.",
+    "visual": "Partir de situações hipotéticas: documentos em etapas distintas, dúvida sobre o andamento, conferência em campo. Formular perguntas, sem inventar números ou afirmar que essa é a situação atual de um município.",
+    "targetSeconds": 20,
+    "wordCount": 41
+  },
+  {
+    "id": "03-motorize",
+    "startSeconds": 35,
+    "endSeconds": 43,
+    "title": "A solução",
+    "text": "Motorize. Uma plataforma para conectar o entregador, a fiscalização e a gestão municipal, em uma experiência integrada.",
+    "visual": "Revelação do logo oficial. Conexão visual das três aplicações. Impacto de marca após a última palavra do bloco anterior, com respiro para a locução.",
+    "targetSeconds": 8,
+    "wordCount": 17
+  },
+  {
+    "id": "04-cadastro",
+    "startSeconds": 43,
+    "endSeconds": 70,
+    "title": "Cadastro e acompanhamento",
+    "text": "Pelo celular, o entregador cria sua conta e preenche o cadastro em etapas. Informa os dados da atividade e da motocicleta, envia os documentos e revisa tudo antes de concluir. Pode parar e continuar depois. E, se houver uma pendência, acompanha o motivo e sabe o que precisa corrigir.",
+    "visual": "Mais tela real e menos texto: criação de conta, etapas dados e moto, upload, revisão e acompanhamento com motivo da pendência. Demonstrar pelo menos quatro interações em tela, com dados fictícios e identificadores ocultados.",
+    "targetSeconds": 27,
+    "wordCount": 49
+  },
+  {
+    "id": "05-credencial",
+    "startSeconds": 70,
+    "endSeconds": 90,
+    "title": "Credencial digital",
+    "text": "Depois da aprovação, a credencial digital reúne foto, identificação da motocicleta, validade e QR Code. Ela fica salva no aparelho e pode ser apresentada mesmo sem internet. Uma forma prática de levar a identificação profissional para cada trajeto.",
+    "visual": "Tela real da credencial e versão reconstruída em camadas, com ampliação de QR e detalhes. Dados e QR ilustrativos na peça; não publicar tokens válidos nem identificadores.",
+    "targetSeconds": 20,
+    "wordCount": 38
+  },
+  {
+    "id": "06-fiscalizacao",
+    "startSeconds": 90,
+    "endSeconds": 116,
+    "title": "Fiscalização online e offline",
+    "text": "Para o agente em campo, a conferência começa pela leitura do QR Code. Com conexão, a consulta é feita online. Sem sinal, o pacote previamente baixado permite verificar a assinatura digital e consultar as informações disponíveis no aparelho. Quando a conexão volta, as consultas pendentes podem ser sincronizadas.",
+    "visual": "Mostrar atualização do pacote, leitura do QR, resultado válido, indicador sem sinal, fila pendente e sincronização. Ressaltar necessidade de pacote prévio e conferência de foto/placa. Não sugerir consulta online ao servidor enquanto offline.",
+    "targetSeconds": 26,
+    "wordCount": 48
+  },
+  {
+    "id": "07-gestao",
+    "startSeconds": 116,
+    "endSeconds": 150,
+    "title": "Painel municipal",
+    "text": "No painel municipal, a equipe acompanha a fila de solicitações e analisa os documentos em uma visão organizada. Pode registrar uma pendência, aprovar um cadastro e gerenciar as credenciais. Indicadores ajudam a acompanhar o processo. E o mapa apresenta informações agregadas por área, com atenção à privacidade. Tudo conectado ao mesmo fluxo de trabalho.",
+    "visual": "Dar protagonismo ao painel real: fila, início da análise, documento, decisão e histórico, credenciais e indicadores. Mostrar mapa agregado real. Valores claramente demonstrativos; nenhuma alegação de adoção oficial ou resultado de implantação.",
+    "targetSeconds": 34,
+    "wordCount": 54
+  },
+  {
+    "id": "08-assinatura",
+    "startSeconds": 150,
+    "endSeconds": 165,
+    "title": "Assinatura final",
+    "text": "Menos informação dispersa. Mais clareza para quem entrega, mais apoio para quem fiscaliza e uma visão integrada para quem gere. Motorize. Tecnologia para quem move a cidade.",
+    "visual": "Ecossistema com as três interfaces. Encerramento com logo oficial e assinatura. Evitar promessas quantitativas. Respiro musical antes e depois do nome da marca.",
+    "targetSeconds": 15,
+    "wordCount": 27
+  }
+]

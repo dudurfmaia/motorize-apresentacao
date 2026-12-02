@@ -1,0 +1,23 @@
+{
+  "purpose": "Additional application coverage for V2",
+  "onlyDedicatedSyntheticAccountChanged": true,
+  "pendingReasonVisible": true,
+  "correctionResubmission": true,
+  "allDocumentsReviewed": true,
+  "credentialIssued": true,
+  "realBusinessLogicUnchanged": true,
+  "screens": [
+    "01-fila",
+    "02-analise",
+    "03-documento-pendente",
+    "04-pendencia-entregador",
+    "05-corrigir-documento",
+    "06-reenvio",
+    "07-documentos-aceitos",
+    "08-confirmacao",
+    "09-aprovada",
+    "10-nova-credencial",
+    "11-dashboard-atual"
+  ],
+  "privacy": "Fictional local test accounts and original synthetic seed documents only; personal identifiers hidden; credential QR replaced with an illustrative code explicitly marked as invalid."
+}
