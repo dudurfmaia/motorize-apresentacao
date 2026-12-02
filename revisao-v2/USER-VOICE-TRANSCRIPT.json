@@ -1,0 +1,142 @@
+{
+  "segments": [
+    {
+      "text": "Antes de a cidade despertar, alguém já está a caminho.",
+      "start": 0.057,
+      "end": 3.707,
+      "blockId": "01-cidade"
+    },
+    {
+      "text": "Entre o comércio e a casa de cada pessoa, existe quem faz a cidade acontecer. Gente que trabalha, entrega e conecta.",
+      "start": 4.167,
+      "end": 11.967,
+      "blockId": "01-cidade"
+    },
+    {
+      "text": "Mas, quando informações e documentos ficam espalhados, um processo simples pode virar retrabalho.",
+      "start": 12.877,
+      "end": 18.667,
+      "blockId": "02-problema"
+    },
+    {
+      "text": "Quem entrega precisa saber o que enviar e acompanhar o próprio cadastro. Quem analisa precisa encontrar os documentos certos. E quem fiscaliza precisa conferir uma credencial com confiança.",
+      "start": 18.887,
+      "end": 30.017,
+      "blockId": "02-problema"
+    },
+    {
+      "text": "Motorize. Uma plataforma para conectar o entregador, a fiscalização e a gestão municipal, em uma experiência integrada.",
+      "start": 30.687,
+      "end": 37.957,
+      "blockId": "03-motorize"
+    },
+    {
+      "text": "Pelo celular, o entregador cria sua conta e preenche o cadastro em etapas.",
+      "start": 38.837,
+      "end": 42.747,
+      "blockId": "04-cadastro"
+    },
+    {
+      "text": "Informa os dados da atividade e da motocicleta, envia os documentos e revisa tudo antes de concluir.",
+      "start": 42.997,
+      "end": 48.657,
+      "blockId": "04-cadastro"
+    },
+    {
+      "text": "Pode parar e continuar depois. E, se houver uma pendência, acompanha o motivo e sabe exatamente o que precisa corrigir.",
+      "start": 48.967,
+      "end": 55.747,
+      "blockId": "04-cadastro"
+    },
+    {
+      "text": "Depois da aprovação, a credencial digital reúne foto, identificação da motocicleta, validade e QR Code.",
+      "start": 56.497,
+      "end": 63.387,
+      "blockId": "05-credencial"
+    },
+    {
+      "text": "Ela fica salva no aparelho e pode ser apresentada mesmo sem internet.",
+      "start": 63.697,
+      "end": 67.437,
+      "blockId": "05-credencial"
+    },
+    {
+      "text": "Uma forma prática de levar a identificação profissional para cada trajeto.",
+      "start": 67.757,
+      "end": 71.457,
+      "blockId": "05-credencial"
+    },
+    {
+      "text": "Para o agente em campo, a conferência começa pela leitura do QR Code.",
+      "start": 72.137,
+      "end": 75.877,
+      "blockId": "06-fiscalizacao"
+    },
+    {
+      "text": "Com conexão, a consulta é feita online.",
+      "start": 76.247,
+      "end": 78.437,
+      "blockId": "06-fiscalizacao"
+    },
+    {
+      "text": "Sem sinal, o pacote previamente baixado permite verificar a assinatura digital e consultar as informações disponíveis no aparelho.",
+      "start": 78.857,
+      "end": 86.047,
+      "blockId": "06-fiscalizacao"
+    },
+    {
+      "text": "Quando a conexão volta, as consultas pendentes podem ser sincronizadas.",
+      "start": 86.297,
+      "end": 89.877,
+      "blockId": "06-fiscalizacao"
+    },
+    {
+      "text": "No painel municipal, a equipe acompanha a fila de solicitações e analisa os documentos em uma visão organizada.",
+      "start": 90.667,
+      "end": 96.537,
+      "blockId": "07-gestao"
+    },
+    {
+      "text": "Pode registrar uma pendência, aprovar um cadastro e gerenciar as credenciais.",
+      "start": 96.887,
+      "end": 101.427,
+      "blockId": "07-gestao"
+    },
+    {
+      "text": "Indicadores ajudam a acompanhar o processo.",
+      "start": 101.767,
+      "end": 104.147,
+      "blockId": "07-gestao"
+    },
+    {
+      "text": "E o mapa apresenta informações agregadas por área, com atenção à privacidade.",
+      "start": 104.387,
+      "end": 108.627,
+      "blockId": "07-gestao"
+    },
+    {
+      "text": "Tudo conectado ao mesmo fluxo de trabalho.",
+      "start": 108.887,
+      "end": 111.457,
+      "blockId": "07-gestao"
+    },
+    {
+      "text": "Menos informação dispersa.",
+      "start": 112.087,
+      "end": 113.627,
+      "blockId": "08-assinatura"
+    },
+    {
+      "text": "Mais clareza para quem entrega, mais apoio para quem fiscaliza e uma visão integrada para quem gere.",
+      "start": 113.917,
+      "end": 120.407,
+      "blockId": "08-assinatura"
+    },
+    {
+      "text": "Motorize. Tecnologia para quem move a cidade.",
+      "start": 120.737,
+      "end": 124.839,
+      "blockId": "08-assinatura"
+    }
+  ]
+}

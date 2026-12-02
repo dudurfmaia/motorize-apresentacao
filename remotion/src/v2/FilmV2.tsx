@@ -1,4 +1,5 @@
-import { AbsoluteFill, staticFile, useVideoConfig } from "remotion";
+import { UserCaptionsV2 } from "./UserCaptions";
+import { AbsoluteFill, Sequence, staticFile, useVideoConfig } from "remotion";
 import { Audio } from "@remotion/media";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
 import { fade } from "@remotion/transitions/fade";
@@ -34,7 +35,7 @@ export const FilmV2 = ({
       !voiceoverFile)
   )
     throw new Error(
-      "V2 final requires three licensed footage files and the ElevenLabs voice supplied by the user.",
+      "V2 final requires all three original illustrations and the voice supplied by the user.",
     );
   return (
     <AbsoluteFill style={{ background: "#0a0a0a" }}>
@@ -129,11 +130,14 @@ export const FilmV2 = ({
         </TransitionSeries.Sequence>
       </TransitionSeries>
       {voiceoverFile && (
-        <Audio
-          name="Locução ElevenLabs fornecida pelo usuário"
-          src={staticFile(voiceoverFile)}
-          premountFor={fps}
-        />
+        <Sequence name="Locução e legendas sincronizadas" premountFor={fps}>
+          <Audio
+            name="Mixagem com a locução ElevenLabs fornecida pelo usuário"
+            src={staticFile(voiceoverFile)}
+            premountFor={fps}
+          />
+          <UserCaptionsV2 />
+        </Sequence>
       )}{" "}
       {draft && (
         <div
@@ -147,7 +151,9 @@ export const FilmV2 = ({
             letterSpacing: 2,
           }}
         >
-          V2 · MONTAGEM EM DESENVOLVIMENTO · FILMAGENS E NOVA LOCUÇÃO PENDENTES
+          {voiceoverFile
+            ? "V2 · MONTAGEM EM DESENVOLVIMENTO · FILMAGENS PENDENTES"
+            : "V2 · MONTAGEM EM DESENVOLVIMENTO · FILMAGENS E NOVA LOCUÇÃO PENDENTES"}
         </div>
       )}
     </AbsoluteFill>

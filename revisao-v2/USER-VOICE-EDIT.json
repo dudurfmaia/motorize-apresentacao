@@ -1,0 +1,194 @@
+{
+  "sourceSeconds": 124.8391875,
+  "containerSeconds": 124.839125,
+  "editedSeconds": 165,
+  "allExpectedBlocksPresent": true,
+  "sourceTempoChanged": false,
+  "method": "Sentence boundaries transcribed; original samples retained at rate 1; pauses added between utterances to allow application demonstrations. Six-millisecond edge fades prevent clicks. No voice synthesis or speech replacement.",
+  "sentences": [
+    {
+      "blockId": "01-cidade",
+      "sourceStartSeconds": 0.057,
+      "sourceEndSeconds": 3.707,
+      "editedStartSeconds": 0.6,
+      "editedEndSeconds": 4.3,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "01-cidade",
+      "sourceStartSeconds": 4.167,
+      "sourceEndSeconds": 11.967,
+      "editedStartSeconds": 6.35,
+      "editedEndSeconds": 14.2,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "02-problema",
+      "sourceStartSeconds": 12.877,
+      "sourceEndSeconds": 18.667,
+      "editedStartSeconds": 15.6,
+      "editedEndSeconds": 21.44,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "02-problema",
+      "sourceStartSeconds": 18.887,
+      "sourceEndSeconds": 30.017,
+      "editedStartSeconds": 23.02,
+      "editedEndSeconds": 34.2,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "03-motorize",
+      "sourceStartSeconds": 30.687,
+      "sourceEndSeconds": 37.957,
+      "editedStartSeconds": 35.34,
+      "editedEndSeconds": 42.66,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "04-cadastro",
+      "sourceStartSeconds": 38.837,
+      "sourceEndSeconds": 42.747,
+      "editedStartSeconds": 43.6,
+      "editedEndSeconds": 47.56,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "04-cadastro",
+      "sourceStartSeconds": 42.997,
+      "sourceEndSeconds": 48.657,
+      "editedStartSeconds": 52.11,
+      "editedEndSeconds": 57.82,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "04-cadastro",
+      "sourceStartSeconds": 48.967,
+      "sourceEndSeconds": 55.747,
+      "editedStartSeconds": 62.37,
+      "editedEndSeconds": 69.2,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "05-credencial",
+      "sourceStartSeconds": 56.497,
+      "sourceEndSeconds": 63.387,
+      "editedStartSeconds": 70.6,
+      "editedEndSeconds": 77.54,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "05-credencial",
+      "sourceStartSeconds": 63.697,
+      "sourceEndSeconds": 67.437,
+      "editedStartSeconds": 79.6,
+      "editedEndSeconds": 83.39,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "05-credencial",
+      "sourceStartSeconds": 67.757,
+      "sourceEndSeconds": 71.457,
+      "editedStartSeconds": 85.45,
+      "editedEndSeconds": 89.2,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "06-fiscalizacao",
+      "sourceStartSeconds": 72.137,
+      "sourceEndSeconds": 75.877,
+      "editedStartSeconds": 90.6,
+      "editedEndSeconds": 94.39,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "06-fiscalizacao",
+      "sourceStartSeconds": 76.247,
+      "sourceEndSeconds": 78.437,
+      "editedStartSeconds": 96.95666666666666,
+      "editedEndSeconds": 99.19666666666667,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "06-fiscalizacao",
+      "sourceStartSeconds": 78.857,
+      "sourceEndSeconds": 86.047,
+      "editedStartSeconds": 101.76333333333334,
+      "editedEndSeconds": 109.00333333333333,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "06-fiscalizacao",
+      "sourceStartSeconds": 86.297,
+      "sourceEndSeconds": 89.877,
+      "editedStartSeconds": 111.57,
+      "editedEndSeconds": 115.2,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "07-gestao",
+      "sourceStartSeconds": 90.667,
+      "sourceEndSeconds": 96.537,
+      "editedStartSeconds": 116.6,
+      "editedEndSeconds": 122.52,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "07-gestao",
+      "sourceStartSeconds": 96.887,
+      "sourceEndSeconds": 101.427,
+      "editedStartSeconds": 125.7075,
+      "editedEndSeconds": 130.2975,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "07-gestao",
+      "sourceStartSeconds": 101.767,
+      "sourceEndSeconds": 104.147,
+      "editedStartSeconds": 133.485,
+      "editedEndSeconds": 135.915,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "07-gestao",
+      "sourceStartSeconds": 104.387,
+      "sourceEndSeconds": 108.627,
+      "editedStartSeconds": 139.1025,
+      "editedEndSeconds": 143.3925,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "07-gestao",
+      "sourceStartSeconds": 108.887,
+      "sourceEndSeconds": 111.457,
+      "editedStartSeconds": 146.58,
+      "editedEndSeconds": 149.2,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "08-assinatura",
+      "sourceStartSeconds": 112.087,
+      "sourceEndSeconds": 113.627,
+      "editedStartSeconds": 150.6,
+      "editedEndSeconds": 152.19,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "08-assinatura",
+      "sourceStartSeconds": 113.917,
+      "sourceEndSeconds": 120.407,
+      "editedStartSeconds": 152.86389583333334,
+      "editedEndSeconds": 159.40389583333334,
+      "playbackRate": 1
+    },
+    {
+      "blockId": "08-assinatura",
+      "sourceStartSeconds": 120.737,
+      "sourceEndSeconds": 124.839,
+      "editedStartSeconds": 160.07779166666666,
+      "editedEndSeconds": 164.19997916666668,
+      "playbackRate": 1
+    }
+  ]
+}

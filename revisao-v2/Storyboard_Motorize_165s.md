@@ -1,10 +1,10 @@
 # Motorize V2 — estrutura de 165 segundos
 
-Objetivo: substituir a moto vetorial por filmagens reais licenciadas, formular a problemática antes da solução e dedicar 107 segundos (43–150 s) aos fluxos das aplicações. A versão original de 75 s permanece preservada.
+Objetivo: substituir a moto vetorial por três imagens cinematográficas originais geradas por IA, formular a problemática antes da solução e dedicar 107 segundos (43–150 s) aos fluxos das aplicações. A versão original de 75 s permanece preservada.
 
 ## 00:00–00:15 · A cidade em movimento
 
-Planos reais de motociclista com capacete, preparação da moto, entregas e comércio. Material de banco identificado como ilustrativo; sem atribuir a localização a Toritama.
+Três imagens originais geradas por IA, com movimento de câmera e dissoluções: preparação, trajeto e comércio. Identificação explícita como cenas ilustrativas de IA, sem atribuir a localização a Toritama.
 
 ## 00:15–00:35 · A problemática
 
@@ -34,8 +34,10 @@ Dar protagonismo ao painel real: fila, início da análise, documento, decisão 
 
 Ecossistema com as três interfaces. Encerramento com logo oficial e assinatura. Evitar promessas quantitativas. Respiro musical antes e depois do nome da marca.
 
-## Pendências externas
+## Materiais utilizados
 
-Filmagens de banco: buscas bloqueadas pela política de rede em Pexels/Mixkit/Pixabay/Coverr. Nenhum clipe foi selecionado, baixado ou liberado para uso ainda. A licença de cada clipe será registrada antes da inclusão.
+Imagens: geração original por IA, em substituição aos bancos indisponíveis. Não são filmagens reais.
 
-Locução: usuário irá gerar no ElevenLabs e retornar o áudio. Não há uma nova locução pronta nesta revisão. A voz antiga do Gemini não será tratada como voz nova do ElevenLabs.
+Locução: arquivo enviado pelo usuário, 124,839 segundos. Pausas de montagem completam os 165 segundos sem alterar o ritmo ou o tom da voz. A voz Gemini da V1 não é utilizada.
+
+Trilha e efeitos: síntese original de 165 segundos, com música reduzida durante a fala.

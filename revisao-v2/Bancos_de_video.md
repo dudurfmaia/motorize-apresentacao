@@ -1,18 +1,9 @@
-# Filmagens reais — pesquisa e licença
+# Imagens da abertura V2
 
-Buscas pretendidas:
+A pesquisa de bancos gratuitos não produziu clipes com download e licença verificáveis neste ambiente. Nenhum desses clipes foi utilizado.
 
-- Pexels: https://www.pexels.com/search/videos/motorcycle%20delivery/
-- Pexels, motociclista urbano: https://www.pexels.com/search/videos/motorcyclist%20city/
-- Mixkit: https://mixkit.co/free-stock-video/motorcycle/
+Com autorização do usuário para resolver a falta de imagens reais, foram geradas três imagens originais por IA: preparação do motociclista, deslocamento urbano e entrega no comércio. A edição usa movimento de câmera e dissoluções sobre essas imagens estáticas. Não se trata de filmagem real. A abertura informa “Cenas ilustrativas geradas por IA”. Pessoas, local e motocicletas são fictícios e não representam endosso, operação real ou implantação em Toritama.
 
-Licenças a verificar antes de selecionar qualquer arquivo:
+Arquivos: `remotion/public/v2/01-preparacao.png`, `02-cidade.png`, `03-entrega.png`.
 
-- Pexels: https://www.pexels.com/license/
-- Mixkit: https://mixkit.co/license/
-
-Estado atual: a política de rede bloqueou os quatro bancos consultados (Pexels, Mixkit, Pixabay, Coverr) com HTTP 403 do proxy. Não há clipes selecionados nem licença validada. As URLs acima são buscas, não recomendações de clipes já liberados.
-
-Critérios: uso comercial permitido no ativo específico; plano horizontal 16:9; preferir 4K ou 1440p, mínimo 1080p; motociclista usando capacete; sem manobras perigosas ou marcas em destaque; evitar identificação facial e placas legíveis. Priorizar preparação da moto, close de capacete/ignição, entrega ao comércio e deslocamento urbano com condução segura. Não apresentar outro local como Toritama nem sugerir que uma pessoa de banco usa ou endossa o Motorize.
-
-Para cada clipe utilizado, registrar URL original, autor, licença aplicável, data da verificação e eventuais restrições. A licença precisa cobrir o arquivo específico; disponibilidade gratuita não basta. Não remover marca d'água nem usar clipe de licença editorial em publicidade.
+As telas dos aplicativos e o logo são materiais do projeto Motorize, capturados e utilizados separadamente das imagens de IA. A música e os efeitos são síntese original. A narração ElevenLabs foi enviada pelo usuário.

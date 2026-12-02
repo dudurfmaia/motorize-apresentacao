@@ -1,15 +1,18 @@
-# Motorize V2 — revisão em desenvolvimento
+# Motorize V2 — 2min45s
 
-Corte proposto de **2min45s**, com a problemática antes da solução e **1min47s** dedicados aos aplicativos.
+Montagem com a problemática antes da solução e **1min47s dedicados às aplicações**.
 
-- [Prompt, textos e tempos para o ElevenLabs](ElevenLabs_Motorize_165s.md)
-- [Textos separados dos oito blocos](elevenlabs/)
+Abertura: três imagens cinematográficas originais geradas por IA, animadas com movimento de câmera e dissoluções, identificadas como ilustrativas. As imagens não representam operação real ou localização em Toritama.
+
+Narração: arquivo ElevenLabs enviado pelo usuário, preservando voz e velocidade. Foram acrescentadas pausas para as demonstrações. Trilha e efeitos são síntese original, com legendas sincronizadas em português.
+
+As capturas derivam de fluxos reais executados localmente com dados fictícios: pendência, correção, reenvio, aprovação, emissão da credencial e fiscalização online/offline. Os identificadores foram ocultados e o QR exibido é uma demonstração sem validade. Os indicadores apresentados são dados demonstrativos.
+
+- [Projeto Remotion editável](../remotion/)
+- [Legendas SRT](Legendas_voz_usuario_165s.srt)
 - [Storyboard](Storyboard_Motorize_165s.md)
-- [Pesquisa de bancos e licenças](Bancos_de_video.md)
-- [Projeto Remotion V2](../remotion/)
+- [Origem das imagens](Bancos_de_video.md)
+- [Roteiro e direção usados para a voz](ElevenLabs_Motorize_165s.md)
+- [Validação dos fluxos](WORKFLOW-VALIDATION.json)
 
-![Montagem em desenvolvimento](previa-de-cenas/montagem-em-desenvolvimento.jpg)
-
-Estas imagens são quadros de uma montagem em desenvolvimento, não um novo MP4 final. Falta selecionar e conferir a licença das filmagens reais e receber a locução ElevenLabs gerada pelo usuário. O arquivo MP4 na raiz do repositório continua sendo a versão original de 75 segundos.
-
-A revisão não reutiliza a moto vetorial criticada na abertura. Os espaços para filmagem são explicitamente identificados enquanto os ativos não estiverem disponíveis. As capturas de aplicação derivam de fluxos locais executados com dados fictícios, incluindo pendência, correção, reenvio, aprovação e emissão da credencial. Identificadores foram ocultados e o QR substituído por uma demonstração sem validade.
+![Quadros da montagem V2](previa-de-cenas/montagem-v2.jpg)

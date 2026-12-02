@@ -1,28 +1,21 @@
-# Motorize V2 — projeto Remotion em desenvolvimento
+# Motorize V2 — projeto Remotion editável
 
-165 segundos · 2560 × 1440 · 60 fps. A composição principal é `MotorizeV2` e a prévia é `MotorizeV2Preview`.
+165 segundos · 2560 × 1440 · 60 fps. Composição principal: `MotorizeV2`.
 
 ```sh
 npm ci
 npm run dev -- --no-open
+node scripts/render-v2.cjs
 ```
 
-O projeto é independente do QuantumOne. O MP4 original de 75 segundos continua na raiz do repositório, preservado.
+O renderizador usa `/usr/bin/chromium`; ajuste o caminho em outro computador. Para prévia: `node scripts/render-v2.cjs --preview`.
 
-## Estado da revisão
+O projeto é independente do QuantumOne. A V1 de 75 segundos foi preservada na raiz.
 
-- Nova abertura com três slots de filmagem real; a moto vetorial da V1 não é usada na V2.
-- Problemática antes da marca e 107 segundos dedicados às aplicações.
-- Onze capturas adicionais do fluxo real: pendência, correção, reenvio, análise, aprovação e nova credencial.
-- Interfaces e logo originais preservados. Identificadores ocultados; QR das novas capturas substituído por código de demonstração sem validade.
-- A versão de montagem ainda não tem filmagens licenciadas nem a voz ElevenLabs que o usuário fornecerá. Abertura sem arquivos exibe aviso de pendência. Não é uma versão final renderizada.
+A abertura contém três imagens originais geradas por IA, animadas com movimento de câmera e dissoluções. As cenas são ilustrativas e não são filmagens reais nem comprovam localização, cliente ou implantação municipal. O aviso correspondente aparece na abertura. Não são usados clipes de bancos cuja licença não foi verificada.
 
-## Concluir
+A voz foi fornecida pelo usuário, com duração original de 124,839 segundos. Foram acrescentadas pausas para demonstrar os aplicativos até 165 segundos; não foi alterada a velocidade nem o tom. As legendas acompanham a voz editada. Trilha e efeitos foram sintetizados originalmente para esta montagem. As faixas separadas estão em `public/v2/audio`.
 
-Salve clipes licenciados em `public/v2/stock` e o áudio do usuário em `public/v2/audio`. Informe os caminhos relativos a `public/` nas props `footagePrepFile`, `footageRideFile`, `footageDeliveryFile` e `voiceoverFile`. Ajuste as durações das cenas à locução natural, respeitando o limite total de 180 segundos. A imagem da tela e as animações de demonstração permanecem determinísticas.
+As telas são capturas da aplicação real em ambiente local com dados fictícios. Foram executados cadastro, pendência, correção, reenvio, análise, aprovação, emissão de credencial e verificações online/offline. O QR exibido é uma demonstração sem validade. Logo oficial preservado. Os indicadores exibidos são dados de demonstração, não resultados de uma implantação real. O mapa mostra os agrupamentos do banco demonstrativo sobre fundo neutro; os tiles externos não estavam disponíveis.
 
-Para solicitar uma exportação final, use `draft:false`: a composição exige os três clipes e a nova locução. O aviso de montagem desaparece nessa configuração. Antes de exportar, revisar a licença de cada clipe, sincronizar legendas e mixar música/efeitos conforme o roteiro.
-
-A música e a locução Gemini da V1 não são reutilizadas como se fossem a nova faixa ElevenLabs. Não são necessárias chaves de API para abrir este projeto com os materiais locais.
-
-Consulte `../revisao-v2/ElevenLabs_Motorize_165s.md`, `Storyboard_Motorize_165s.md` e `Bancos_de_video.md` para roteiro, direção de voz e situação da pesquisa de filmagens.
+Os parâmetros `footagePrepFile`, `footageRideFile` e `footageDeliveryFile` apontam para as imagens originais locais. `voiceoverFile` aponta para a mixagem com a voz. Não são necessárias credenciais ou chaves de API para renderizar.

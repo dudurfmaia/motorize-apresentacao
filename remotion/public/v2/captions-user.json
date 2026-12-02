@@ -1,0 +1,163 @@
+[
+  {
+    "text": "Antes de a cidade despertar, alguém já está a caminho.",
+    "startMs": 600,
+    "endMs": 4300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Entre o comércio e a casa de cada pessoa, existe quem faz a cidade acontecer. Gente que trabalha, entrega e conecta.",
+    "startMs": 6350,
+    "endMs": 14200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Mas, quando informações e documentos ficam espalhados, um processo simples pode virar retrabalho.",
+    "startMs": 15600,
+    "endMs": 21440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Quem entrega precisa saber o que enviar e acompanhar o próprio cadastro. Quem analisa precisa encontrar os documentos certos. E quem fiscaliza precisa conferir uma credencial com confiança.",
+    "startMs": 23020,
+    "endMs": 34200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Motorize. Uma plataforma para conectar o entregador, a fiscalização e a gestão municipal, em uma experiência integrada.",
+    "startMs": 35340,
+    "endMs": 42660,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Pelo celular, o entregador cria sua conta e preenche o cadastro em etapas.",
+    "startMs": 43600,
+    "endMs": 47560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Informa os dados da atividade e da motocicleta, envia os documentos e revisa tudo antes de concluir.",
+    "startMs": 52110,
+    "endMs": 57820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Pode parar e continuar depois. E, se houver uma pendência, acompanha o motivo e sabe exatamente o que precisa corrigir.",
+    "startMs": 62370,
+    "endMs": 69200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Depois da aprovação, a credencial digital reúne foto, identificação da motocicleta, validade e QR Code.",
+    "startMs": 70600,
+    "endMs": 77540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Ela fica salva no aparelho e pode ser apresentada mesmo sem internet.",
+    "startMs": 79600,
+    "endMs": 83390,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Uma forma prática de levar a identificação profissional para cada trajeto.",
+    "startMs": 85450,
+    "endMs": 89200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Para o agente em campo, a conferência começa pela leitura do QR Code.",
+    "startMs": 90600,
+    "endMs": 94390,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Com conexão, a consulta é feita online.",
+    "startMs": 96957,
+    "endMs": 99197,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Sem sinal, o pacote previamente baixado permite verificar a assinatura digital e consultar as informações disponíveis no aparelho.",
+    "startMs": 101763,
+    "endMs": 109003,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Quando a conexão volta, as consultas pendentes podem ser sincronizadas.",
+    "startMs": 111570,
+    "endMs": 115200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "No painel municipal, a equipe acompanha a fila de solicitações e analisa os documentos em uma visão organizada.",
+    "startMs": 116600,
+    "endMs": 122520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Pode registrar uma pendência, aprovar um cadastro e gerenciar as credenciais.",
+    "startMs": 125708,
+    "endMs": 130298,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Indicadores ajudam a acompanhar o processo.",
+    "startMs": 133485,
+    "endMs": 135915,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "E o mapa apresenta informações agregadas por área, com atenção à privacidade.",
+    "startMs": 139102,
+    "endMs": 143392,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Tudo conectado ao mesmo fluxo de trabalho.",
+    "startMs": 146580,
+    "endMs": 149200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Menos informação dispersa.",
+    "startMs": 150600,
+    "endMs": 152190,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Mais clareza para quem entrega, mais apoio para quem fiscaliza e uma visão integrada para quem gere.",
+    "startMs": 152864,
+    "endMs": 159404,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Motorize. Tecnologia para quem move a cidade.",
+    "startMs": 160078,
+    "endMs": 164200,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

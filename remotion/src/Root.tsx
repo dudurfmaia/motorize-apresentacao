@@ -8,7 +8,8 @@ import { ManagementV2 } from "./v2/Management";
 import { EndingV2 } from "./v2/Ending";
 import { FilmV2 } from "./v2/FilmV2";
 import { Composition, Folder } from "remotion";
-export const RemotionRoot=()=> (<>
+export const RemotionRoot = () => (
+  <>
     <Composition
       id="MotorizeV2"
       component={FilmV2}
@@ -17,11 +18,11 @@ export const RemotionRoot=()=> (<>
       fps={60}
       durationInFrames={9900}
       defaultProps={{
-        footagePrepFile: "",
-        footageRideFile: "",
-        footageDeliveryFile: "",
-        voiceoverFile: "",
-        draft: true,
+        footagePrepFile: "v2/01-preparacao.png",
+        footageRideFile: "v2/02-cidade.png",
+        footageDeliveryFile: "v2/03-entrega.png",
+        voiceoverFile: "v2/audio/mix-com-locucao.wav",
+        draft: false,
       }}
     />
     <Composition
@@ -32,11 +33,11 @@ export const RemotionRoot=()=> (<>
       fps={30}
       durationInFrames={4950}
       defaultProps={{
-        footagePrepFile: "",
-        footageRideFile: "",
-        footageDeliveryFile: "",
-        voiceoverFile: "",
-        draft: true,
+        footagePrepFile: "v2/01-preparacao.png",
+        footageRideFile: "v2/02-cidade.png",
+        footageDeliveryFile: "v2/03-entrega.png",
+        voiceoverFile: "v2/audio/mix-com-locucao.wav",
+        draft: false,
       }}
     />
     <Folder name="MotorizeV2-Cenas">
@@ -47,7 +48,7 @@ export const RemotionRoot=()=> (<>
         height={1440}
         fps={60}
         durationInFrames={918}
-        defaultProps={{ prepFile: "", rideFile: "", deliveryFile: "" }}
+        defaultProps={{ prepFile: "v2/01-preparacao.png", rideFile: "v2/02-cidade.png", deliveryFile: "v2/03-entrega.png" }}
       />
       <Composition
         id="V2-Problematica"
@@ -106,4 +107,5 @@ export const RemotionRoot=()=> (<>
         durationInFrames={900}
       />
     </Folder>
-</>);
+  </>
+);
