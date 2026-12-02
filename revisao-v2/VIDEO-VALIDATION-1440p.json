@@ -1,0 +1,16 @@
+{
+  "file": "Motorize_V2_Quem_Move_A_Cidade_1440p60.mp4",
+  "sha256": "68dfeea3363cd68144a88de8987165229ef065c667a2c3f49719532f45060324",
+  "bytes": 64267593,
+  "seconds": 165.0,
+  "width": 2560,
+  "height": 1440,
+  "frames": 9900,
+  "fps": "60/1",
+  "codec": "h264",
+  "fullDecodePassed": true,
+  "blackSectionsDetected": false,
+  "voiceProvidedByUser": true,
+  "illustrationsGeneratedByAI": true,
+  "masterAssembledFromNative1440p60Segments": true
+}
